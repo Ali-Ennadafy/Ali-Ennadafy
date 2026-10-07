@@ -61,7 +61,7 @@ I'm a **QA Automation Engineer** passionate about building reliable, maintainabl
 ###  Mid Term (2026 - 2027)
 - 🔄 JavaScript / TypeScript (Advanced for QA)
 - 🔄 QA Automation (Playwright)
-- 📝 Mobile Testing (Appium)
+- 🔄 Mobile Testing (Appium)
 - 🔄 CI/CD (GitHub Actions + Jenkins)
 - 📝 Reporting Allure
 - 🔄 Containers (Docker)
