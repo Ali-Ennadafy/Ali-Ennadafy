@@ -60,7 +60,7 @@ I'm a **Junior QA Automation Engineer** passionate about building reliable, main
 
 ###  Mid Term (2026 - 2027)
 - 🔄 JavaScript / TypeScript (Advanced for QA)
-- 🔄 QA Automation (Playwright)
+- ✅ QA Automation (Playwright)
 - 🔄 Mobile Testing (Appium)
 - 🔄 CI/CD (GitHub Actions + Jenkins)
 - 📝 Reporting Allure
@@ -74,7 +74,7 @@ I'm a **Junior QA Automation Engineer** passionate about building reliable, main
 <td width="33%" valign="top">
 
 ###  Long Term (2027+)
-- 📝 SDET / Strong QA Automation Engineer
+- 🔄 SDET / Strong QA Automation Engineer
 - 📝 Continuous Learning
 - 📝 AI-assisted Test Automation
 
