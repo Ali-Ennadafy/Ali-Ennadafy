@@ -2,11 +2,11 @@
 
 # Ali Ennadafy
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=Junior+QA+Automation+Engineer;Web+%7C+API+%7C+Mobile+Browser+Testing;JavaScript+%7C+Playwright+%7C+Appium" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=QA+Automation+Engineer;Web+%7C+API+%7C+Mobile+Browser+Testing;JavaScript+%7C+Playwright+%7C+Appium" alt="Typing SVG" />
 
 ### Junior QA Automation Engineer | Software Testing
 
-I'm a Junior QA Automation Engineer focused on building practical test automation solutions for web applications, REST APIs, and mobile browsers.
+I'm QA Automation Engineer focused on building practical test automation solutions for web applications, REST APIs, and mobile browsers.
 
 I work primarily with JavaScript, Playwright, Appium, and WebdriverIO, with hands-on experience in test framework development, Page Object Model (POM), API testing, and CI/CD integration.
 
