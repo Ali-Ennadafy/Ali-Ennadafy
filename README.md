@@ -164,7 +164,6 @@ A mobile browser automation project focused on testing web applications through 
 - 📝 Jenkins
 - 📝 Advanced SQL & Database Testing
 - 📝 AI Application Testing
-- 📝 Test Strategy & Automation Architecture
 - 📝 SDET / Quality Engineering Skills
 
 </td>
